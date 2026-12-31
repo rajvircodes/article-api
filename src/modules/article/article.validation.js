@@ -1,6 +1,6 @@
-import { Cursor } from "mongoose";
 import { z } from "zod";
-export const getArticleSchema = z.object({
+
+export const getArticlesSchema = z.object({
   q: z.string().trim().min(1).optional(),
 
   category: z.string().trim().min(1).optional(),
