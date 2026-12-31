@@ -1,5 +1,5 @@
 import express from "express";
-
+import articleRoutes from "./modules/article/article.routes.js";
 const app = express();
 // global middleware
 app.use(express.json());
@@ -11,5 +11,7 @@ app.get("/health", (req, res) => {
     message: "Article API is running...",
   });
 });
+
+app.use("/api/v1/articles", articleRoutes);
 
 export default app;
