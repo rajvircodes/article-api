@@ -1,9 +1,8 @@
-import { success } from "zod";
-import { getArticles } from "./article.service";
+import { getArticles } from "./article.service.js";
 
 export const getArticlesController = async (req, res, next) => {
   try {
-    const articles = await getArticles(req.validateQuery);
+    const articles = await getArticles(req.validatedQuery);
 
     res.status(200).json({
       success: true,

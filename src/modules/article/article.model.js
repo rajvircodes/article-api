@@ -3,7 +3,7 @@ import mongoose, { mongo } from "mongoose";
 const articleSchema = new mongoose.Schema(
   {
     title: {
-      type: string,
+      type: String,
       required: [true, " Article title is required"],
       trim: true,
       minLength: [200, "Title cannot exceed 200 characters"],
@@ -16,12 +16,12 @@ const articleSchema = new mongoose.Schema(
       lowercase: true,
     },
     excerpt: {
-      type: string,
+      type: String,
       required: [true, "Article excerpt is required"],
       maxLength: [300, "Excerpt cannot be exceed 300 character"],
     },
     content: {
-      type: string,
+      type: String,
       required: [true, "Article content is required"],
     },
 

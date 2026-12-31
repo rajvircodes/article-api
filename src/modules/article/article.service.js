@@ -1,4 +1,4 @@
-import Article from "./article.model";
+import Article from "./article.model.js";
 
 export const getArticles = async (query) => {
   const articles = await Article.find({
