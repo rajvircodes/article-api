@@ -1,4 +1,4 @@
-import mongoose, { mongo } from "mongoose";
+import mongoose from "mongoose";
 
 const articleSchema = new mongoose.Schema(
   {
@@ -71,6 +71,12 @@ articleSchema.index({
   publishedAt: -1,
   category: 1,
   _id: -1,
+});
+
+articleSchema.index({
+  title: "text",
+  excerpt: "text",
+  content: "text",
 });
 
 const Article = mongoose.model("Article", articleSchema);
